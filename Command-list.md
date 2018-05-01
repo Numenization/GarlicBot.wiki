@@ -1,3 +1,9 @@
+By default, all commands begin with '!'
+
+For example, to use the shutdown command, you say: "!shutdown"
+
+***
+
 * _**General**_
     1. **shutdown**: Shuts down the bot.
     1. **restart**: Restarts the bot.
