@@ -1,4 +1,4 @@
 Welcome to the GarlicBot wiki!
 
-* Commands list and usage
+* [Command list and usage](https://github.com/Numenization/GarlicBot/wiki/Command-list)
 * Installation
